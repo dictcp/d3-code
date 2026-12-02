@@ -19,7 +19,7 @@ import * as Ref from "effect/Ref";
 import * as Stream from "effect/Stream";
 
 import * as Environment from "../../../environment/ServerEnvironment.ts";
-import * as HostResources from "../../../resourceTelemetry/HostResources.ts";
+import * as HostResources from "../../../resourceMonitor/HostResources.ts";
 import * as ThreadCommandExecutor from "../../../orchestration-v2/ThreadCommandExecutor.ts";
 import * as ThreadManagement from "../../../orchestration-v2/ThreadManagementService.ts";
 import * as Projects from "../../../project/ProjectService.ts";

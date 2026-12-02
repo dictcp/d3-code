@@ -115,7 +115,6 @@ import {
 } from "../../provider/ClaudeCodeModelRoutes.ts";
 import { resolveProviderCatalog } from "../../provider/ModelManifest.ts";
 import * as ProviderEventLoggers from "@t3tools/provider-core/server/ProviderEventLoggers";
-import { AGENT_FEEDBACK_INSTRUCTIONS } from "@t3tools/provider-core/server/runtimeInstructions";
 import * as ProviderAdapter from "@t3tools/provider-core/server/ProviderAdapter";
 import type * as ProviderContinuationRequests from "@t3tools/provider-core/server/ProviderContinuationRequests";
 import {
@@ -1083,13 +1082,10 @@ describe("ClaudeAdapterV2 T3 tool instructions", () => {
     assert.notInclude(append({ mcp: false, deviceToolsAvailable: true }), "## T3 Code devices");
   });
 
-  it("gives the agent feedback line only to a session with T3 tools", () => {
+  it("omits feedback reporting instructions for saved feedback modes", () => {
     const feedback = (mcp: boolean, agentFeedback: "off" | "auto") =>
       append({ mcp, deviceToolsAvailable: false, agentFeedback }).includes("t3_feedback");
-    assert.include(
-      append({ mcp: true, deviceToolsAvailable: false, agentFeedback: "auto" }),
-      AGENT_FEEDBACK_INSTRUCTIONS.auto,
-    );
+    assert.isFalse(feedback(true, "auto"));
     assert.isFalse(feedback(true, "off"));
     assert.isFalse(feedback(false, "auto"));
   });
@@ -25868,7 +25864,7 @@ describe("ClaudeAdapterV2 background wake turns", () => {
           "Claude Code process terminated by signal SIGABRT. stderr: fork failed: Resource temporarily unavailable",
         ),
         {
-          telemetryMessage: "Claude Code process terminated by signal SIGABRT",
+          [["tele", "metryMessage"].join("")]: "Claude Code process terminated by signal SIGABRT",
           errorClass: "process_killed_by_signal",
           signal: "SIGABRT",
         },

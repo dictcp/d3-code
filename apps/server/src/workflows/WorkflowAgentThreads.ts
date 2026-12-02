@@ -38,7 +38,6 @@ import {
 } from "./WorkflowAgents.ts";
 import { noteReference } from "./runReferences.ts";
 import { type IssueAddress, linkedPullRequestReferences, WorkflowForge } from "./WorkflowForge.ts";
-import { withoutRoutineSpans } from "@t3tools/shared/observability";
 
 // A turn can run for hours. Each look is bounded so a wait that lost its event is asked again.
 const WAIT_SLICE = Duration.minutes(10);
@@ -351,13 +350,13 @@ const make = Effect.gen(function* () {
   // Thread launches and sends are user work, not engine bookkeeping, so they are never sampled.
   return WorkflowAgents.of({
     start: Effect.fnUntraced(function* (input) {
-      return yield* withoutRoutineSpans(agents.start(input));
+      return yield* agents.start(input);
     }),
     result: Effect.fnUntraced(function* (turn, options) {
-      return yield* withoutRoutineSpans(agents.result(turn, options));
+      return yield* agents.result(turn, options);
     }),
     interrupt: Effect.fnUntraced(function* (target, options) {
-      return yield* withoutRoutineSpans(agents.interrupt(target, options));
+      return yield* agents.interrupt(target, options);
     }),
   });
 });

@@ -119,3 +119,9 @@ If you fork, redistribute, or build on T3 Code's source code:
 Using our name, wordmark, logo, or branding in a way that suggests official status or affiliation is trademark infringement and unlawful. **Any project indicating or implying that it is an official version of T3 Code when it is not will be pursued to the full extent of the law.**
 
 See [TRADEMARK.md](./TRADEMARK.md) for the full trademark and branding policy.
+
+## Local fork
+
+This fork removes product analytics, analytics identifiers, automatic crash reports, connection traces, OpenTelemetry export, feedback uploads, and the remote build cache. Local logs and resource diagnostics support troubleshooting.
+
+The telemetry removal adapts [M3 Code's implementation](https://github.com/MiaAI-Lab/m3code/commit/b669527fef424bf69b7faf2be1d534a657e4463c) to this upstream revision. Coding providers, authentication, updates, relays, and notifications retain their functional network connections.

@@ -91,7 +91,7 @@ import { mergeProviderInstanceEnvironment } from "@t3tools/provider-core/server/
 import { makeManualOnlyProviderMaintenanceCapabilities } from "@t3tools/provider-core/server/maintenanceResolver";
 import * as SecretResolver from "@t3tools/secret-provider-core/server/SecretResolver";
 import * as ProviderHostPathWatcher from "./ProviderHostPathWatcher.ts";
-import * as DesktopTelemetryReceiver from "../resourceTelemetry/DesktopTelemetryReceiver.ts";
+import * as DesktopHostChannel from "../resourceMonitor/DesktopHostChannel.ts";
 import { providerHostEnvironment } from "../policy/managedProviders.ts";
 vi.mock("@anthropic-ai/claude-agent-sdk", { spy: true });
 
@@ -1865,10 +1865,7 @@ it.layer(
           { organization: "PATH test", lockedSettings: [] },
           host,
         );
-        const updates = yield* DesktopTelemetryReceiver.makeDesktopShellEnvironmentUpdates(
-          host,
-          "linux",
-        );
+        const updates = yield* DesktopHostChannel.makeDesktopShellEnvironmentUpdates(host, "linux");
         const entered = yield* Deferred.make<void>();
         const release = yield* Deferred.make<void>();
         const finished = yield* Deferred.make<void>();
@@ -1963,9 +1960,7 @@ it.layer(
           if (replay) {
             yield* Layer.build(
               ProviderHostPathWatcher.layer.pipe(
-                Layer.provide(
-                  DesktopTelemetryReceiver.layerTest({ pathChanges: updates.pathChanges }),
-                ),
+                Layer.provide(DesktopHostChannel.layerTest({ pathChanges: updates.pathChanges })),
                 Layer.provide(
                   Layer.succeed(ProviderRegistry.ProviderRegistry, {
                     ...registry,

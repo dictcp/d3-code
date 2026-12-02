@@ -1,7 +1,6 @@
 import { assert, describe, it } from "@effect/vitest";
 
 import {
-  AGENT_FEEDBACK_INSTRUCTIONS,
   buildRuntimeInstructions,
   PULL_REQUEST_LINKING_INSTRUCTIONS,
 } from "./runtimeInstructions.ts";
@@ -58,7 +57,7 @@ describe("buildRuntimeInstructions", () => {
     assert.include(instructions, "call unwatch_pull_request");
   });
 
-  it("carries the feedback line of the agent feedback mode, and none while it is off", () => {
+  it("keeps feedback reporting out of runtime instructions for every saved mode", () => {
     assert.notInclude(buildRuntimeInstructions({ harness: "Codex" }), "t3_feedback");
     assert.notInclude(
       buildRuntimeInstructions({ harness: "Codex", agentFeedback: "off" }),
@@ -66,9 +65,9 @@ describe("buildRuntimeInstructions", () => {
     );
     for (const agentFeedback of ["on-request", "auto"] as const) {
       for (const pullRequestLinking of [true, false]) {
-        assert.include(
+        assert.notInclude(
           buildRuntimeInstructions({ harness: "Codex", agentFeedback, pullRequestLinking }),
-          AGENT_FEEDBACK_INSTRUCTIONS[agentFeedback],
+          "t3_feedback",
         );
       }
     }
