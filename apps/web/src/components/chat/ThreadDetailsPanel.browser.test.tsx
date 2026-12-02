@@ -14,7 +14,7 @@ import { AsyncResult, Atom } from "effect/reactivity";
 import { expect, it, vi } from "vite-plus/test";
 import { page } from "vite-plus/test/browser";
 
-const SCRATCH_ROOT = "/home/user/.t3/scratch";
+const SCRATCH_ROOT = "/home/user/.d3/scratch";
 
 const state = vi.hoisted(() => ({
   workspaceRoot: "",
@@ -412,7 +412,7 @@ it("lists the t3.json actions on disk when the actions menu opens again after th
   await chooser.click();
   await expect.element(page.getByRole("menu")).not.toBeInTheDocument();
 
-  // A setup hook rewrites this checkout's t3.json outside T3 Code.
+  // A setup hook rewrites this checkout's t3.json outside D3 Code.
   t3File.disk = t3Json("Dev 4200");
 
   await chooser.click();
@@ -420,7 +420,7 @@ it("lists the t3.json actions on disk when the actions menu opens again after th
 });
 
 it("updates the draft base branch instead of checking out a previous worktree when forceNewWorktree is set", async () => {
-  const worktreePath = "/work/repo/.t3/worktrees/prev";
+  const worktreePath = "/work/repo/.d3/worktrees/prev";
   const draftId = DraftId.make("multi-model-draft");
   using fixture = setup({
     workspaceRoot: "/work/repo",

@@ -119,7 +119,7 @@ const makeServerConfig = (
     },
     auth,
     cwd: "/workspace/render",
-    keybindingsConfigPath: "/workspace/.t3/keybindings.json",
+    keybindingsConfigPath: "/workspace/.d3/keybindings.json",
     keybindings: [],
     issues: [],
     providers,

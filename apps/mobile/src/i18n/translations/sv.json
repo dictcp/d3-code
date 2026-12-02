@@ -16,10 +16,10 @@
   "ece7c59acc26a52f": "Löser deltan",
   "72ff7998c0bc5796": "Checkar ut filer",
   "f999afca00c8768e": "Har stannat",
-  "1c0b60942485e277": [["organization"], " hanterar uppdateringar av T3 Code."],
-  "3790963245580be2": [
+  "445b72f5c5a589b2": [["organization"], " manages D3 Code updates."],
+  "6210d7b8b3664184": [
     ["organization"],
-    " hanterar uppdateringar av T3 Code. Bara stabila versioner kan installeras."
+    " manages D3 Code updates. Only stable releases can be installed."
   ],
   "78f24f0bffc911e5": [["organization"], " begränsar trådar till Övervakat."],
   "3d01047596ba4f86": [["organization"], " begränsar trådar till Godkänn ändringar automatiskt."],
@@ -57,7 +57,7 @@
   "173fdc5b4643db9d": "Inte installerad på den här datorn.",
   "844111bf06abda7b": "Behöver åtkomst till nyckelringen för att läsa sina cookies.",
   "5200d1e06ba2b6af": "Ingen krypteringsnyckel i nyckelringen. Logga in i webbläsaren en gång och försök sedan igen.",
-  "5ca851d41763ed6e": "Ge T3 Code Full skivåtkomst i Systeminställningar → Integritet och säkerhet och försök sedan igen.",
+  "e447efa40b32becc": "Give D3 Code Full Disk Access in System Settings → Privacy & Security, then retry.",
   "0014fd338f658c7e": "Avsluta webbläsaren först så att dess cookie-databas kan läsas.",
   "a9c9b92f663fa340": "Import från den här webbläsaren går inte på den här plattformen.",
   "d8429a8868b599d8": "Systemets nyckelring kunde inte nås. Kontrollera att skrivbordets nyckelring körs och är upplåst och försök sedan igen.",
@@ -2613,23 +2613,23 @@
     ["host"],
     "."
   ],
-  "c74f5d4944999841": [
-    "Den här klienten kräver en nyare server. Uppdatera T3 Code på ",
+  "8e2eb8fd4dcc6369": [
+    "This client requires a newer server. Update D3 Code on ",
     ["host"],
-    " för att ansluta."
+    " to connect."
   ],
   "061db4286660c980": "Den här enheten är offline",
   "7ada273df5553bca": "Den här enheten läser fortfarande in sin T3 Connect-inloggning",
   "bc1e9f13486ec3a5": [["host"], " väntar på att någon ska godkänna den här enheten"],
-  "48914c27b7c236c1": [["host"], " kör en äldre T3 Code"],
+  "28865332849e7636": [["host"], " runs an older D3 Code"],
   "1264a8595d7f54c0": "Den här enhetens klocka går fel",
   "7f1fbbeca06af652": [["host"], " är inte länkad till ditt T3 Connect-konto"],
   "a74cb03733de05dd": "T3 Connect returnerade ett fel",
   "9cb566bb725d2984": ["Tunneln för ", ["host"], " håller fortfarande på att konfigureras"],
   "57dea97fc7fb406f": ["T3 Connect är inte aktiverat för ", ["host"]],
   "ec84381209552a7a": ["Tunneln för ", ["host"], " är offline"],
-  "ff7dd3aab2eb7853": ["Tunneln fungerar, men T3 Code på ", ["host"], " svarade inte"],
-  "d5e292bd317ce0f5": ["T3 Code på ", ["host"], " skickade ett oväntat svar"],
+  "2a0f7692aa652061": ["Tunnel works, but D3 Code on ", ["host"], " did not answer"],
+  "b72a3583bd71842b": ["D3 Code on ", ["host"], " sent an unexpected answer"],
   "1eaee247ae41504e": ["Tunneladressen för ", ["host"], " kunde inte slås upp"],
   "e10f24b8aaffb6cc": ["Den säkra anslutningen till tunneln för ", ["host"], " misslyckades"],
   "89afd6fd3f7e1da0": ["Tunneln för ", ["host"], " nekade anslutningen"],
@@ -2639,16 +2639,16 @@
   "c987a6d0235cc6c4": "Den här enheten når inte T3 Connect",
   "8f820ec6dbabefd2": ["Den här enheten når inte tunneln för ", ["host"]],
   "5ec39810fe974f5c": ["T3 Connect kunde inte nå tunneln för ", ["host"]],
-  "51ae508ed80acee6": ["T3 Code på ", ["host"], " godtog inte den här enheten"],
-  "0bdc021cb93821d7": ["T3 Code på ", ["host"], " svarade inte"],
-  "bb54c41bcdcd711b": [
-    "Öppna Inställningar > Delning och åtkomst på ",
+  "df53e075c159f485": ["D3 Code on ", ["host"], " did not accept this device"],
+  "632d44741ecad65d": ["D3 Code on ", ["host"], " did not answer"],
+  "2cb58ade52fc4b32": [
+    "On ",
     ["host"],
-    " eller kör `t3 connect status`."
+    ", check Settings > Sharing & access or run `d3 connect status`."
   ],
-  "b3fb340aca1c3cf1": "Anslut den här enheten till internet. T3 Code återansluter av sig själv.",
-  "6c121f1343c70355": "Vänta en stund. T3 Code försöker igen av sig själv.",
-  "50aa3d832d08ed63": "Om den fortsätter att vänta, läs in igen eller starta om T3 Code på den här enheten.",
+  "88ad70fb3191a202": "Connect this device to the internet. D3 Code reconnects on its own.",
+  "078c2c0290b99b8c": "Wait a moment. D3 Code retries on its own.",
+  "86f246ce507def68": "If it keeps waiting, reload or restart D3 Code on this device.",
   "d8acbd125d2486c5": [
     "Öppna Inställningar > Delning och åtkomst på en enhet som redan är ansluten till ",
     ["host"],
@@ -2661,14 +2661,8 @@
     ["host"],
     " och godkänn den här enheten."
   ],
-  "f3e316ff9ac84c8f": [
-    "Eller kör `t3 auth connect-device approve ",
-    ["code"],
-    "` på ",
-    ["host"],
-    "."
-  ],
-  "2cdb53a074eaf3e2": ["Uppdatera T3 Code på ", ["host"], "."],
+  "5e4b2ac497220ba5": ["Or run `d3 auth connect-device approve ", ["code"], "` on ", ["host"], "."],
+  "f253f46bced0f293": ["Update D3 Code on ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Aktivera automatiskt datum och tid på den här enheten och på ",
     ["host"],
@@ -2680,18 +2674,18 @@
     ["host"],
     " och aktivera T3 Connect."
   ],
-  "5aa542d96a0586e4": "Vänta en minut. T3 Code försöker igen av sig själv.",
-  "da20a85d67fc4a71": "Vänta några minuter. T3 Code försöker igen av sig själv.",
+  "33508a53f8c70224": "Wait a minute. D3 Code retries on its own.",
+  "e4080370693ef1a1": "Wait a few minutes. D3 Code retries on its own.",
   "e3f82d69d5f4af68": "Om det fortsätter att misslyckas, kopiera diagnostiken och rapportera det.",
-  "22c061bbf746d551": ["Se till att ", ["host"], " är vaken och att T3 Code körs på den."],
+  "70bf07f89c3f886c": ["Make sure ", ["host"], " is awake and D3 Code is running on it."],
   "39eb7a38b5f05efa": [
     "Ett VPN eller en Tailscale-exitnod på ",
     ["host"],
     " kan blockera tunneln (port 7844). Stäng av det eller tillåt tunneln."
   ],
-  "3819e28f9f4791d8": ["Öppna eller starta om T3 Code på ", ["host"], "."],
+  "3ec3303bdffe990b": ["Open or restart D3 Code on ", ["host"], "."],
   "9bf7e48e6694d2cf": ["Se till att ", ["host"], " är vaken och online."],
-  "66be29976146fa46": "Starta om T3 Code på den här enheten.",
+  "7a965d4d0530ba74": "Restart D3 Code on this device.",
   "a06bdd94d9a766d7": [
     "Om det fortsätter att misslyckas, ta bort ",
     ["host"],
@@ -2709,11 +2703,11 @@
     ["host"],
     "."
   ],
-  "af6e26f55b8534f4": ["Se till att T3 Code körs på ", ["host"], "."],
+  "6df1426c8b52d55d": ["Make sure D3 Code is running on ", ["host"], "."],
   "908211dc25baaa25": "Försök igen. Om det fortsätter att misslyckas, kopiera diagnostiken.",
   "d794ec1b0592d85a": "Den här enheten",
   "febd60fc49e52e52": ["Tunnel för ", ["host"]],
-  "77cf0dd437e97fc8": ["T3 Code på ", ["host"]],
+  "4bb7ad1c4d8d08e9": ["D3 Code on ", ["host"]],
   "19525502f7f9d83d": "Orsak",
   "142615b813f083e3": "HTTP-status",
   "5097e97ca9105f0b": "Försök",
@@ -2731,12 +2725,12 @@
     ["connectionId"],
     " är inte tillgänglig."
   ],
-  "14c3786a3f156c23": [
-    "Den här adressen kör nu en annan T3 Code-installation (",
+  "2f34a3800901759a": [
+    "This address now runs a different D3 Code install (",
     ["actual"],
-    ", inte ",
+    ", not ",
     ["expected"],
-    "). Ta bort anslutningen och lägg till den igen."
+    "). Remove this connection and add it again."
   ],
   "6a7eefcdebd51956": "Miljöns autentiseringsuppgift är ogiltig.",
   "0a923bdf389555ac": "Miljöns autentiseringsuppgift ger inte den åtkomst som krävs.",
@@ -2759,7 +2753,7 @@
     ],
     ")."
   ],
-  "c8b5aa11f271a13f": ["T3 Code på ", ["host"], " var för upptagen för att svara."],
+  "e44fe1d5ed1e5c7d": ["D3 Code on ", ["host"], " was too busy to answer."],
   "8abbb805af80b2a5": "Uppgifterna för parkopplingen är ogiltiga.",
   "f0d1a3ad1f6a872f": [
     "Den adressen leder till ",
@@ -2770,12 +2764,8 @@
   "78b74c9039fcde9a": "Bara sparade bearer-miljöer kan redigeras.",
   "3aebd53b885b54da": "Den sparade bearer-uppgiften är inte tillgänglig.",
   "91944040850cf263": "Miljöns etikett får inte vara tom.",
-  "b621c5f18bf15dbe": [
-    "Uppdatera T3 Code på ",
-    ["host"],
-    " manuellt; det kan inte uppdatera sig självt."
-  ],
-  "eb5348123c451d7e": [["host"], " kom inte tillbaka med en kompatibel version av T3 Code."],
+  "6d01a95acfc47004": ["Update D3 Code on ", ["host"], " manually; it cannot update itself."],
+  "ab5c00aaaa18cb7e": [["host"], " did not come back on a compatible D3 Code version."],
   "967e098b5f1cd486": "Tillgänglig",
   "7ca97056e5a14fad": "Offline",
   "e5178e2feb17b236": "Ansluter...",
@@ -2909,7 +2899,7 @@
   "95690dfe04bff138": ["Reläet råkade ut för ett internt fel (", ["reason"], ")."],
   "451052f59781a678": "Reläet fick timeout innan begäran var klar (HTTP 504). Försök igen om några minuter. Om det fortsätter att misslyckas, kopiera spårnings-ID:t när du rapporterar det.",
   "cd1b7f7fe4209f60": ["Reläet returnerade en oväntad HTTP ", ["status"], "."],
-  "9aaa21da01497d8d": "Har varit offline ett tag, så dess T3 Connect-tunnel togs bort. Starta T3 Code på den datorn och uppdatera till den senaste versionen för att återansluta.",
+  "f6ee07b7cd492b45": "Offline for a while, so its T3 Connect tunnel was removed. Start D3 Code on that computer and update it to the latest version to reconnect.",
   "2047a3b7ca77f365": "Kunde inte läsa in reläets DPoP-bevisnyckel.",
   "9516251633488486": "Tidsgränsen nåddes vid utbyte av reläets DPoP-åtkomsttoken.",
   "1860144bdea16f13": "Tidsgränsen nåddes vid listning av reläets miljöer.",
@@ -3279,12 +3269,12 @@
   "94e485621988ab44": ["Sökväg: ", ["path"]],
   "ff56417bdb195448": ["Miljö: ", ["environment"]],
   "d4c2ae84e841347e": ["Det här tar bort ", ["count"], " grupperade projektposter."],
-  "883dcb0264d65bf1": "De trådarna och eventuella arkiverade trådar tas bort från T3 Code. Leverantörssessioner behålls.",
-  "f8991a490732b907": "Eventuella arkiverade trådar tas bort från T3 Code. Leverantörssessioner behålls.",
+  "f4a3d02e784aaffa": "Those threads and any archived threads are deleted from D3 Code. Provider sessions are kept.",
+  "5902bef866b5cea6": "Any archived threads are deleted from D3 Code. Provider sessions are kept.",
   "bebcd316dae945d9": "Det här tar bara bort projektposterna, inte filerna på disken.",
   "35dbd4fa0d95b57e": "Andra poster i det här grupperade projektet påverkas inte.",
   "0e54bead1984a4c7": "Den här åtgärden kan inte ångras.",
-  "fc2ffe5f298d89fa": "Den här miljösessionen är inte längre giltig (invalid_credential). Uppdatera sidan eller avsluta och öppna T3 Code igen.",
+  "e4665f5b2b5416da": "This environment session is no longer valid (invalid_credential). Refresh the page or quit and reopen D3 Code.",
   "f35ed412353e4761": "Miljön svarade inte på PR-begäran.",
   "fbd8f6c6e68baa18": "Miljön togs bort.",
   "d08ccb18ce9f350f": "Miljöns HTTP-anslutning är inte klar.",
@@ -3517,7 +3507,7 @@
   "86fd5e56fce46f08": "Konfigurerad hook",
   "983f531acc51c3c2": "Varför får jag den här frågan?",
   "2f74dfe54d8347e3": "Full åtkomst hoppar över godkännanden, men en fråga-regel i agentens egna inställningar matchar den här åtgärden, så den frågar ändå. Ta bort eller begränsa regeln för att slippa de här frågorna.",
-  "ec72bcb7a2beb08b": "Full åtkomst hoppar över godkännanden, men agenten stannar ändå för några egna säkerhetskontroller som ingen inställning kan hoppa över, till exempel en radering vars sökväg den inte kan verifiera. T3 Code kan inte stänga av dem, så kontrollera begäran och godkänn den om den är vad du väntar dig.",
+  "c721e8d55d361c00": "Full access skips approvals, but the agent still stops for a few safety checks of its own that no setting can skip, such as a delete whose path it can't verify. D3 Code can't turn these off, so check the request and approve it if it's what you expect.",
   "1c7d050a23500052": [
     [
       "count",
@@ -5452,15 +5442,15 @@
   "b6696b946a92478c": [["name"], " (installation, när klar)"],
   "28876a1af0f91aaf": [["name"], " (installation)"],
   "88cabe9d3d76aa3c": [["name"], " (när klar)"],
-  "1d532ae8b2574e59": [
-    "Den här prompten är längre än ",
+  "ee0958be3390d501": [
+    "This prompt is longer than ",
     ["maxLength"],
-    " tecken, så T3 Code öppnade den inte."
+    " characters, so D3 Code did not open it."
   ],
-  "6c259b0d84925fb1": "Den här prompten innehöll bara dolda tecken, så den kan vara skadlig. T3 Code öppnade den inte.",
-  "5ce2e1997e265e92": "Den här länken pekar på en pull request som T3 Code inte kan läsa.",
+  "e7f6ba78a305404f": "This prompt had only hidden characters, so it may be malicious. D3 Code did not open it.",
+  "8ebd2c8a6535f65e": "This link names a pull request D3 Code cannot read.",
   "7e2a2a42f64ae9aa": "Den här länken har ingen prompt.",
-  "a1c2c8fb58478ef7": "Den här länken pekar på ett repo som T3 Code inte kan läsa.",
+  "afe086f272c42662": "This link names a repository D3 Code cannot read.",
   "f6dd82054d2c8b75": [
     "När du stoppar skickar ",
     ["environment"],
@@ -5725,7 +5715,6 @@
   "53bd5713144c647c": "Basgren",
   "1a1bbef01a4c2aaf": "Mål",
   "b6d8055f0ebe5dbc": "Klientlagring",
-  "eca8f0f5e82dca02": "Diagnostik",
   "fc4d22d805be5987": "Konto",
   "52057c74d550af7f": "Licenser för öppen källkod",
   "91f39260b17d267c": "Licensmeddelande",
@@ -5754,7 +5743,7 @@
   "5d4dcc8a1fbee6bf": "Förhandsversion",
   "11d80d67a8861a8c": "Beta",
   "72204cfcf2944f48": "Mobil kontrollyta för dina aktiva kodmiljöer",
-  "4dff75c6cde64b6e": "T3 Code, trådar",
+  "24e2f146d214c2fb": "D3 Code, Threads",
   "fef8fba3d31d6e90": ["Försök ladda upp ", ["name"], " igen"],
   "c487d01b5d9e8bf4": ["Laddar upp ", ["name"], ", ", ["percent"], " %"],
   "6958c12e7c5bf16f": "Försök igen",
@@ -6746,12 +6735,12 @@
     ["reason"],
     " Du kan fortfarande använda den strömmade webbläsaren för den här fliken."
   ],
-  "dfeb121b3d5b58c6": ["Uppdatera T3 Code på ", ["environment"]],
+  "0f73bedd2a054f02": ["Update D3 Code on ", ["environment"]],
   "75468727bc97f171": ["Inte ansluten till ", ["environment"]],
   "ef0966762e0bc8a2": ["Kan inte nå ", ["host"]],
-  "af5b12bdf2165f3d": [
+  "5a2a46bba629e761": [
     ["environment"],
-    " kör en version av T3 Code som inte kan öppna sina localhost-sidor på den här enheten. Uppdatera den där och försök sedan igen."
+    " runs a version of D3 Code that can't open its localhost pages on this device. Update it there, then try again."
   ],
   "e0024a2eaf9b5531": [
     "Sidor på localhost i ",
@@ -6917,24 +6906,24 @@
   "a35685d9ad9de747": "Läser in länkade molnmiljöer.",
   "91ca3ba7b2f9d6b6": "Inga ytterligare länkade molnmiljöer.",
   "25ac3bfd75b701a9": ["Ny enhet inloggad på ", ["environment"]],
-  "dc169b011b0738a6": [
+  "5f483b1c09df5793": [
     ["device"],
-    " anslöt via ",
+    " connected through ",
     ["product"],
-    ". Om det inte var du, ta bort den under Inställningar → Åtkomst i T3 Code på den datorn."
+    ". If this was not you, remove it in Settings → Access in D3 Code on that computer."
   ],
-  "c8b9648b261cadc6": [
+  "bfc6895be0355110": [
     [
       "count",
       "plural",
       {
-        "one": [["count"], " enhet"],
-        "other": [["count"], " enheter"]
+        "one": [["count"], " device"],
+        "other": [["count"], " devices"]
       }
     ],
-    " anslöt via ",
+    " connected through ",
     ["product"],
-    ". Om det inte var du, ta bort dem under Inställningar → Åtkomst i T3 Code på den datorn."
+    ". If this was not you, remove them in Settings → Access in D3 Code on that computer."
   ],
   "f4482215b2e1d77f": "Begäran väntar inte längre",
   "e6ba1e177afbaf94": "Den har gått ut eller besvarats någon annanstans.",
@@ -6974,10 +6963,10 @@
   "85a52700c61c0ced": "Adress",
   "0c883e0c85fa0dc2": "Kod",
   "1beaf4a85c14844b": "Parkopplingskod",
-  "063bcb497a48e505": [
-    "Skapa en parkopplingskod på ",
+  "b08a1a72a494ea64": [
+    "Create a pairing code on ",
     ["environment"],
-    ", i dess Inställningar → Delning och åtkomst eller med `t3 auth pairing create`, och ange den här."
+    ", in its Settings → Sharing & access or with `d3 auth pairing create`, and enter it here."
   ],
   "db241d2806290873": "För datorer i ditt lokala nätverk eller tailnet. Datorn behåller sina egna leverantörsuppgifter.",
   "7faad0b047fe4aa9": "Skanna QR-kod",
@@ -7162,16 +7151,6 @@
       "t": "s"
     }
   },
-  "16f7045d6e848fd9": "Krascher vid start",
-  "464403aea87c6189": "Kraschloggen är inte tillgänglig",
-  "7464b878a45eda77": "Poster om krascher vid start sparas bara i App Store- och TestFlight-versioner.",
-  "02a6498aa557646c": "Inga krascher vid start",
-  "551565c1486bab13": "Inget har kraschat appen under start de senaste 7 dagarna.",
-  "21909c9df33e218b": "Åtgärder",
-  "f0f10661820bdfea": "Kopierat",
-  "b2f86b4d505ef0ab": "Kopiera kraschrapport",
-  "93eb8ae0bf209025": "Läser kraschloggen…",
-  "4429ccae147b2b2f": "Klistra in rapporten i ett GitHub-ärende. Den innehåller appversionen, JavaScript-felmeddelandet och komponentstacken. Felmeddelanden kan citera värden från appen, så läs igenom den innan du delar den.",
   "1dd993097b000338": "Kunde inte visa diffen",
   "9f5803fbf9c4c9f2": "Försök läsa in diff-vyn igen.",
   "6303d25312581389": "Försök med diffen igen",
@@ -7384,9 +7363,9 @@
   "20de429f218cecde": [["name"], " är överbelastad"],
   "cc68f10e6c5a1150": "Agenterna väntar hela tiden medan systemet frigör minne och kan sluta svara. Att stoppa den största agenten hjälper resten.",
   "86bfd4007360f1b2": "Agenterna misslyckas när disken är full. Ta bort worktrees du inte längre behöver.",
-  "54088d2b7b56b87b": [
+  "0468f4af7fcf3c02": [
     ["free"],
-    " kvar där T3 Code sparar sina data och worktrees. Agenterna misslyckas när det är fullt. Ta bort worktrees du inte längre behöver."
+    " left where D3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
   ],
   "79c1175191d93fb9": "Arbetet väntar på en ledig processor större delen av tiden, så agenter och byggen går långsamt.",
   "a6932d527b6e3772": "Arbetet väntar på läsningar och skrivningar till disken större delen av tiden, så agenterna går långsamt.",
@@ -7642,7 +7621,7 @@
   "a20baba0c6f9c47f": "Anslut en miljö",
   "ae0851d12d2bdf5d": "Ärenden från dina miljöers projekt visas här.",
   "d499607681259951": "Anslut igen för att läsa in ärenden.",
-  "129754340233135d": "Uppdatera miljöns T3 Code-server för att bläddra bland ärenden.",
+  "a9afdef01d1650c6": "Update the environment's D3 Code server to browse issues.",
   "6302509a41c43566": "Lägg till en miljö i Inställningar för att bläddra bland dess ärenden.",
   "fc6d5dcb13f10325": "Den här enheten får inte ändra versionshantering i den här miljön.",
   "e3637d4c1e914b96": "Anslut igen för att göra ändringar.",
@@ -9341,12 +9320,8 @@
   "fb3e47fd490abb12": "Rensa trådsökningen",
   "73c444d8a301d049": "Öppna ett formulär för schemalagd uppgift först.",
   "82d19e72f239570e": "Inga matchande trådar",
-  "048f1619c9b7a71d": "Uppdateringen misslyckades",
-  "98221e86b713e652": "Kontrollerar…",
-  "bff2cac3aec08574": "Laddar ned…",
-  "e53efea34895f488": "Uppdatering klar",
-  "e0f68c2e11d6a0a1": "Startar om…",
   "2db0c95613f59c24": "App",
+  "c6ec58887a18667e": "Download updates",
   "18040c4f55f3b533": "Version",
   "89607fc089432360": ["Rensa cache för ", ["environment"], "?"],
   "439396cf73bd66d6": "Detta tar bort offlinetrådar, servermetadata och cachade grenar för den här miljön. Den sparade anslutningen och autentiseringsuppgifterna påverkas inte.",
@@ -9355,6 +9330,7 @@
   "e1a3b3c72fc2b1b5": "Detta tar bort offlinedata för alla miljöer. Anslutningar, autentiseringsuppgifter, kontodata och appinställningar påverkas inte.",
   "8edd95f4b3296668": "Rensa alla cacher",
   "e71312b4146fa272": "Miljöcacher",
+  "21909c9df33e218b": "Åtgärder",
   "07c08d8848b6b769": ["Rensa ", ["size"]],
   "3a006fac1ccf309d": "Rensa cacher",
   "990fbcf67ee6866e": ["Rensa ", ["size"], " cachade data"],
@@ -9395,6 +9371,7 @@
   "a98dd2820514f1f8": "Uppdatering köad",
   "5c9c90869136d851": "Uppdatering körs",
   "d0f8d64ce6c3a96d": "Uppdateringen lyckades",
+  "048f1619c9b7a71d": "Uppdateringen misslyckades",
   "7c822139370cacc2": "Uppdateringen ändrade inget",
   "028bf979f151d2a6": ["Uppdatera ", ["provider"]],
   "765b349b61bb515d": "Miljön är inte längre sparad på den här enheten.",
@@ -10005,6 +9982,7 @@
   "ad4b2266be8e33a7": ["Nedladdningsförlopp för ", ["model"]],
   "a135458db20815f8": "Lokal modell",
   "89761ede903fb92e": "Inte tillgänglig i den här miljön",
+  "98221e86b713e652": "Kontrollerar…",
   "7e5e2d5fb7782e28": ["Verifierar ", ["model"], "…"],
   "b08c65636c1e0169": ["Laddar ned ", ["model"], " · ", ["percent"], " %"],
   "d43bc620c41b02e2": ["Lokal modell · ", ["size"]],
@@ -10400,6 +10378,7 @@
   "b2ec7dff2dde1179": "Redigerar köat meddelande",
   "3cf5edff32d8b019": "Stäng användningsgränser",
   "3b83ac2c1d6ca9ae": "Användningsgränser",
+  "f0f10661820bdfea": "Kopierat",
   "08f84137ff220fcd": "Datum och tid",
   "3b5b767e7f5cb670": "Varaktighet",
   "ab1925265e8f195c": "Minuter",
@@ -10975,7 +10954,7 @@
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " token"],
   "a2195e7a986c1341": "Väntar",
   "c2cd1abeed1da46d": "Kontextkomprimering",
-  "202218c66cf95127": "Skickat av T3 Code",
+  "9430be8b5ba84922": "Sent by D3 Code",
   "c37f986818531665": "Redigera väntande meddelande",
   "de5331276861cb54": "Kopiera meddelande",
   "afe99176d9110617": "Forka från det här svaret",
@@ -11743,12 +11722,6 @@
   "94a98eaedcb11fe4": "Servern kunde inte förbereda det.",
   "bd3eb121e41826a9": "Utkasten kunde inte läsas in.",
   "2fb50136186574af": "Triage",
-  "ca910cc23088a216": "Kunde inte ladda ned uppdateringen.",
-  "2c04f3c4fc32a199": "Kunde inte spara väntande tillstånd.",
-  "e73066565ec617af": "Nedladdad, men appen kunde inte startas om.",
-  "33ceaf55cd028504": "En ny version har laddats ned och installeras automatiskt nästa gång du lämnar appen. Vill du installera den nu i stället?",
-  "e821adbeb7085e2f": "Senare",
-  "f6b7dae49b652100": "Installera nu",
   "6753deea17e91bf5": "Delad användning i ChatGPT",
   "6548d89073d94bb4": [
     {
@@ -11759,7 +11732,7 @@
   ],
   "1f8486f9b5a75976": "Kunde inte spara användningsåtkomst",
   "411d9136c9e0dae3": "Visa agenternas användning?",
-  "b8621dc367f22530": "T3 Code läser det här från varje agent, i hela systemet. Välj vilka agenter du tillåter.",
+  "7b61f05bdf261cfa": "D3 Code reads these from each agent, system-wide. Pick which agents to allow.",
   "16d1331d666983ae": "Du kan ändra detta för varje agent under Inställningar → Leverantörer på webben eller i skrivbordsappen.",
   "20b2af0ee024aed5": [["environment"], " · ", ["detail"]],
   "a4620bf76d66be52": "Tillåt",
@@ -12009,7 +11982,7 @@
   "3c3a60f7ed588826": "Inspelningen kunde inte läsas. Försök spela in igen.",
   "136e886dfbe5951a": "Röstinspelaren är inte redo. Försök igen.",
   "a10ccb794f8ad2a5": "Installera en transkriberingsmodell för den här miljön under Inställningar → Röst och försök sedan igen.",
-  "8aa3e3ac3bbc5255": "Uppdatera T3 Code för att transkribera i en miljö.",
+  "c68fcca0439ac28f": "Update D3 Code to transcribe on an environment.",
   "392ddd7038b5cc2b": "Förbereder",
   "357e12a1c75e47a0": ["Spelar in ", ["time"]],
   "ab3942bf93ba68fc": "Transkriberar",

@@ -1,127 +1,41 @@
-<p align="center">
-  <a href="https://t3.codes">
-    <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
-  </a>
-</p>
+# D3 Code
 
-<h1 align="center">T3 Code</h1>
+D3 Code is an unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code). It runs coding agents from a desktop or web app, with an Android client that pairs with a running environment.
 
-<p align="center">The open-source control plane for coding agents.</p>
+The fork removes first-party product analytics, remote crash reporting, and trace export. It also removes the bundled Cursor SDK's usage-event sender and disables Clerk SDK telemetry. Agent providers and explicitly configured integrations still contact their own services.
 
-<p align="center">
-  <a href="https://t3.codes/download"><strong>Download</strong></a> ·
-  <a href="https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824">iOS</a> ·
-  <a href="https://play.google.com/store/apps/details?id=com.t3tools.t3code">Android</a> ·
-  <a href="https://app.t3.codes">Web</a> ·
-  <a href="./docs/README.md">Docs</a> ·
-  <a href="https://discord.gg/jn4EGJjrvv">Discord</a>
-</p>
+## Install and connect
 
-<p align="center">
-  <a href="https://t3.codes">
-    <img src="./.github/readme/hero.webp" width="100%" alt="T3 Code on desktop with a finished Claude thread, next to the phone app asking to approve a command from Codex" />
-  </a>
-</p>
+- macOS arm64: run `brew install --cask dictcp/tap/d3-code` or extract the ZIP and move **D3 Code.app** to Applications.
+- Android arm64: install the APK from [D3 Code releases](https://github.com/dictcp/d3-code/releases/latest). In D3 Code, add an environment using a pairing URL from the desktop or from `d3 pair`.
+- To install the `d3` command, open **Settings → About** in the desktop app. D3 Code uses `~/.d3` for its server state. Set `D3CODE_HOME` to use a different directory.
 
-T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.
+Update macOS through the Homebrew tap and Android through **Settings → About → Download updates**. The app bundles its model catalog and Android JavaScript. The APK and macOS app use the identifier `io.github.dictcp.d3code`.
 
-It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any [ACP](./docs/user/providers-acp.md) agent. If an agent is set up on your computer, T3 Code can control it.
+## Build from source
 
-## What you get
+Use the Node.js and pnpm versions pinned in [package.json](package.json).
 
-- **Your subscriptions.** T3 Code does not resell tokens. It drives the agents you are already signed in to.
-- **Every agent in one place.** Change models in the middle of a thread. Let Claude hand a task to Codex.
-- **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Android.
-- **Remote ready.** Run agents on any machine. Connect over your local network, Tailscale, or [T3 Connect](./docs/user/remote-access.md).
-- **Git built in.** Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.
-- **Fast.** Performance is a feature here. We measure it, and we treat a dropped frame as a bug.
-- **Open.** Source code is MIT licensed. If you don't like something, fork it under your own branding (see [Trademarks and forks](#trademarks-and-forks)).
-
-## Install
-
-### Desktop app
-
-[Download T3 Code](https://t3.codes/download) for macOS, Windows, or Linux. You can also use a package manager:
-
-| Platform       | Command                                                              |
-| -------------- | -------------------------------------------------------------------- |
-| macOS          | `brew install --cask t3-code`                                        |
-| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |
-| Arch Linux     | `yay -S t3code-bin`                                                  |
-| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |
-| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |
-
-### Command line
-
-This installs the `t3` command. Run `t3` to start the server and open the web app.
-
-```bash
-curl -fsSL https://t3.codes/install.sh | sh
+```sh
+pnpm install --frozen-lockfile
+pnpm exec vp run build:desktop:bundle
 ```
 
-On Windows, in PowerShell:
+On an Apple Silicon Mac with Xcode and Rust installed, run `pnpm exec vp run dist:desktop:dmg:arm64` to package the desktop app. See the [upstream release instructions](https://github.com/pingdotgg/t3code/blob/main/docs/operations/03_release.md) for the native build requirements.
 
-```powershell
-irm https://t3.codes/install.ps1 | iex
+For a local Android release build, set up Java and the Android SDK, prebuild the native project, then assemble the APK. Use a dedicated release signing key when distributing the APK.
+
+```sh
+cd apps/mobile
+EXPO_NO_TELEMETRY=1 APP_VARIANT=production pnpm exec expo prebuild --platform android --no-install
+cd android
+EXPO_NO_TELEMETRY=1 APP_VARIANT=production ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a
 ```
 
-To try it once without an install, run `npx t3@latest`.
+## Source and license
 
-### Phone
+The source is available under the [MIT License](LICENSE). The [M3 Code analytics removal](https://github.com/MiaAI-Lab/m3code/commit/b669527fef424bf69b7faf2be1d534a657e4463c) was used as a reference.
 
-Get the app from the [App Store](https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824) or [Google Play](https://play.google.com/store/apps/details?id=com.t3tools.t3code). Then follow [remote access](./docs/user/remote-access.md) to connect it to your computer.
+## Build host operations
 
-### Sign in to an agent
-
-T3 Code needs one agent that is installed and signed in. For example, install [Claude Code](https://claude.com/product/claude-code) and run `claude auth login`, or install [Codex CLI](https://developers.openai.com/codex/cli) and run `codex login`.
-
-[Provider setup](./docs/user/install.md#providers) has the steps for each agent. [Install T3 Code](./docs/user/install.md) covers nightly builds, AppImage, WSL, and NixOS.
-
-## "Wait, what are you selling me?"
-
-Nothing. We built T3 Code because we wanted the best possible development experience with agents. We were inspired by existing solutions like the Codex desktop app, Conductor, Claude Desktop and Cursor Glass, but none met our bar.
-
-We wanted something performant, remote-ready, and truly open. If we ever go the wrong direction, we want you to have everything you need to fork the source code and build the tool that you want, under your own name and branding.
-
-## Documentation
-
-- [Install and first run](./docs/user/install.md)
-- [Remote access from a phone or another machine](./docs/user/remote-access.md)
-- [Permission modes](./docs/user/permission-modes.md)
-- [Source control](./docs/user/source-control.md)
-- [Connect outside agents over MCP](./docs/user/outside-agents.md)
-- [FAQ](./docs/user/faq.md)
-
-[All docs](./docs/README.md) has the full list.
-
-## Contributing
-
-We have limited review capacity. Small, focused fixes are the most likely to be merged. Features need an approved discussion first.
-
-- Read [CONTRIBUTING.md](./CONTRIBUTING.md) before you report a bug or open a pull request.
-- Put feature requests in [Ideas](https://github.com/pingdotgg/t3code/discussions/categories/ideas).
-- Build from source with the [development runbook](./docs/operations/00_development.md#first-checkout). The [architecture overview](./docs/internals/01_architecture.md) explains how it works.
-- Get help in [Discord](https://discord.gg/jn4EGJjrvv).
-
-## License
-
-The source code in this repository is licensed under the [MIT License](./LICENSE).
-
-## Trademarks and forks
-
-The MIT license applies **only to the source code**. It does not grant any rights to T3 Tools, Inc.'s trademarks, branding, or trade dress, including the **T3 Code** name, wordmark, logos, and application icons.
-
-If you fork, redistribute, or build on T3 Code's source code:
-
-- **Use your own branding.** Replace the T3 Code name, wordmark, logos, and application icons in any public fork, redistributed build, website, package, or app store listing.
-- **Be explicitly clear that your project is unofficial.** Do not use the T3 Code name, wordmark, logo, or branding in your own projects without making it unmistakably clear that your project is unofficial and not affiliated with or endorsed by T3 Tools, Inc.
-
-Using our name, wordmark, logo, or branding in a way that suggests official status or affiliation is trademark infringement and unlawful. **Any project indicating or implying that it is an official version of T3 Code when it is not will be pursued to the full extent of the law.**
-
-See [TRADEMARK.md](./TRADEMARK.md) for the full trademark and branding policy.
-
-## Local fork
-
-This fork removes product analytics, analytics identifiers, automatic crash reports, connection traces, OpenTelemetry export, feedback uploads, and the remote build cache. Local logs and resource diagnostics support troubleshooting.
-
-The telemetry removal adapts [M3 Code's implementation](https://github.com/MiaAI-Lab/m3code/commit/b669527fef424bf69b7faf2be1d534a657e4463c) to this upstream revision. Coding providers, authentication, updates, relays, and notifications retain their functional network connections.
+- 2026-12-02. Installed the pinned Node runtime with `mise install node@26.13.1`. Installed Android NDK 27.1 and Build Tools 37 into the user SDK with `sdkmanager --install 'ndk;27.1.12297006'` and `sdkmanager --install 'build-tools;37.0.0'`. All installs succeeded without sudo.

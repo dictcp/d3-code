@@ -16,10 +16,10 @@
   "ece7c59acc26a52f": "Resolviendo deltas",
   "72ff7998c0bc5796": "Haciendo checkout de archivos",
   "f999afca00c8768e": "Detenido",
-  "1c0b60942485e277": [["organization"], " gestiona las actualizaciones de T3 Code."],
-  "3790963245580be2": [
+  "445b72f5c5a589b2": [["organization"], " manages D3 Code updates."],
+  "6210d7b8b3664184": [
     ["organization"],
-    " gestiona las actualizaciones de T3 Code. Solo se pueden instalar versiones estables."
+    " manages D3 Code updates. Only stable releases can be installed."
   ],
   "78f24f0bffc911e5": [["organization"], " limita los hilos a Supervisado."],
   "3d01047596ba4f86": [["organization"], " limita los hilos a Aceptar ediciones automáticamente."],
@@ -58,7 +58,7 @@
   "173fdc5b4643db9d": "No está instalado en esta máquina.",
   "844111bf06abda7b": "Necesita acceso al Llavero para leer sus cookies.",
   "5200d1e06ba2b6af": "No hay clave de cifrado en tu Llavero. Inicia sesión una vez en ese navegador y vuelve a intentarlo.",
-  "5ca851d41763ed6e": "Concede a T3 Code acceso total al disco en Ajustes del Sistema → Privacidad y seguridad y vuelve a intentarlo.",
+  "e447efa40b32becc": "Give D3 Code Full Disk Access in System Settings → Privacy & Security, then retry.",
   "0014fd338f658c7e": "Cierra primero el navegador para poder leer su base de datos de cookies.",
   "a9c9b92f663fa340": "No se puede importar desde este navegador en esta plataforma.",
   "d8429a8868b599d8": "No se pudo acceder al llavero del sistema. Asegúrate de que el llavero de tu escritorio está en ejecución y desbloqueado y vuelve a intentarlo.",
@@ -2612,23 +2612,23 @@
     ["host"],
     "."
   ],
-  "c74f5d4944999841": [
-    "Este cliente necesita un servidor más reciente. Actualiza T3 Code en ",
+  "8e2eb8fd4dcc6369": [
+    "This client requires a newer server. Update D3 Code on ",
     ["host"],
-    " para conectarte."
+    " to connect."
   ],
   "061db4286660c980": "Este dispositivo no tiene conexión",
   "7ada273df5553bca": "Este dispositivo aún está cargando su inicio de sesión de T3 Connect",
   "bc1e9f13486ec3a5": [["host"], " está esperando a que alguien apruebe este dispositivo"],
-  "48914c27b7c236c1": [["host"], " ejecuta una versión antigua de T3 Code"],
+  "28865332849e7636": [["host"], " runs an older D3 Code"],
   "1264a8595d7f54c0": "El reloj de este dispositivo no está en hora",
   "7f1fbbeca06af652": [["host"], " no está vinculado a tu cuenta de T3 Connect"],
   "a74cb03733de05dd": "T3 Connect devolvió un error",
   "9cb566bb725d2984": ["El túnel de ", ["host"], " aún se está configurando"],
   "57dea97fc7fb406f": ["T3 Connect no está activado en ", ["host"]],
   "ec84381209552a7a": ["El túnel de ", ["host"], " no tiene conexión"],
-  "ff7dd3aab2eb7853": ["El túnel funciona, pero T3 Code en ", ["host"], " no respondió"],
-  "d5e292bd317ce0f5": ["T3 Code en ", ["host"], " envió una respuesta inesperada"],
+  "2a0f7692aa652061": ["Tunnel works, but D3 Code on ", ["host"], " did not answer"],
+  "b72a3583bd71842b": ["D3 Code on ", ["host"], " sent an unexpected answer"],
   "1eaee247ae41504e": ["No se pudo resolver la dirección del túnel de ", ["host"]],
   "e10f24b8aaffb6cc": ["Falló la conexión segura con el túnel de ", ["host"]],
   "89afd6fd3f7e1da0": ["El túnel de ", ["host"], " rechazó la conexión"],
@@ -2638,16 +2638,16 @@
   "c987a6d0235cc6c4": "Este dispositivo no puede acceder a T3 Connect",
   "8f820ec6dbabefd2": ["Este dispositivo no puede acceder al túnel de ", ["host"]],
   "5ec39810fe974f5c": ["T3 Connect no pudo acceder al túnel de ", ["host"]],
-  "51ae508ed80acee6": ["T3 Code en ", ["host"], " no aceptó este dispositivo"],
-  "0bdc021cb93821d7": ["T3 Code en ", ["host"], " no respondió"],
-  "bb54c41bcdcd711b": [
-    "En ",
+  "df53e075c159f485": ["D3 Code on ", ["host"], " did not accept this device"],
+  "632d44741ecad65d": ["D3 Code on ", ["host"], " did not answer"],
+  "2cb58ade52fc4b32": [
+    "On ",
     ["host"],
-    ", revisa Ajustes > Compartir y acceso o ejecuta `t3 connect status`."
+    ", check Settings > Sharing & access or run `d3 connect status`."
   ],
-  "b3fb340aca1c3cf1": "Conecta este dispositivo a internet. T3 Code se vuelve a conectar solo.",
-  "6c121f1343c70355": "Espera un momento. T3 Code lo reintenta solo.",
-  "50aa3d832d08ed63": "Si sigue esperando, recarga o reinicia T3 Code en este dispositivo.",
+  "88ad70fb3191a202": "Connect this device to the internet. D3 Code reconnects on its own.",
+  "078c2c0290b99b8c": "Wait a moment. D3 Code retries on its own.",
+  "86f246ce507def68": "If it keeps waiting, reload or restart D3 Code on this device.",
   "d8acbd125d2486c5": [
     "En un dispositivo ya conectado a ",
     ["host"],
@@ -2660,14 +2660,8 @@
     ["host"],
     ", abre Ajustes > Compartir y acceso y aprueba este dispositivo."
   ],
-  "f3e316ff9ac84c8f": [
-    "O ejecuta `t3 auth connect-device approve ",
-    ["code"],
-    "` en ",
-    ["host"],
-    "."
-  ],
-  "2cdb53a074eaf3e2": ["Actualiza T3 Code en ", ["host"], "."],
+  "5e4b2ac497220ba5": ["Or run `d3 auth connect-device approve ", ["code"], "` on ", ["host"], "."],
+  "f253f46bced0f293": ["Update D3 Code on ", ["host"], "."],
   "1bac9f2b328d0f1a": [
     "Activa la fecha y hora automáticas en este dispositivo y en ",
     ["host"],
@@ -2675,22 +2669,18 @@
   ],
   "959db46811a67482": "Comprueba que este dispositivo ha iniciado sesión en la misma cuenta de T3 Connect que el host.",
   "08623649139481e8": ["En ", ["host"], ", abre Ajustes > Compartir y acceso y activa T3 Connect."],
-  "5aa542d96a0586e4": "Espera un minuto. T3 Code lo reintenta solo.",
-  "da20a85d67fc4a71": "Espera unos minutos. T3 Code lo reintenta solo.",
+  "33508a53f8c70224": "Wait a minute. D3 Code retries on its own.",
+  "e4080370693ef1a1": "Wait a few minutes. D3 Code retries on its own.",
   "e3f82d69d5f4af68": "Si sigue fallando, copia el diagnóstico e infórmalo.",
-  "22c061bbf746d551": [
-    "Asegúrate de que ",
-    ["host"],
-    " está activo y de que T3 Code se está ejecutando en él."
-  ],
+  "70bf07f89c3f886c": ["Make sure ", ["host"], " is awake and D3 Code is running on it."],
   "39eb7a38b5f05efa": [
     "Una VPN o un nodo de salida de Tailscale en ",
     ["host"],
     " puede bloquear el túnel (puerto 7844). Desactívalo o permite el túnel."
   ],
-  "3819e28f9f4791d8": ["Abre o reinicia T3 Code en ", ["host"], "."],
+  "3ec3303bdffe990b": ["Open or restart D3 Code on ", ["host"], "."],
   "9bf7e48e6694d2cf": ["Asegúrate de que ", ["host"], " está activo y conectado."],
-  "66be29976146fa46": "Reinicia T3 Code en este dispositivo.",
+  "7a965d4d0530ba74": "Restart D3 Code on this device.",
   "a06bdd94d9a766d7": [
     "Si sigue fallando, quita ",
     ["host"],
@@ -2708,11 +2698,11 @@
     ["host"],
     "."
   ],
-  "af6e26f55b8534f4": ["Asegúrate de que T3 Code se está ejecutando en ", ["host"], "."],
+  "6df1426c8b52d55d": ["Make sure D3 Code is running on ", ["host"], "."],
   "908211dc25baaa25": "Vuelve a intentarlo. Si sigue fallando, copia el diagnóstico.",
   "d794ec1b0592d85a": "Este dispositivo",
   "febd60fc49e52e52": ["Túnel de ", ["host"]],
-  "77cf0dd437e97fc8": ["T3 Code en ", ["host"]],
+  "4bb7ad1c4d8d08e9": ["D3 Code on ", ["host"]],
   "19525502f7f9d83d": "Causa",
   "142615b813f083e3": "Estado HTTP",
   "5097e97ca9105f0b": "Intentos",
@@ -2726,12 +2716,12 @@
   "1a0b465bc6ae14a6": [["host"], " no respondió en ninguna de las rutas guardadas."],
   "f5ab5f07f6647836": ["El perfil de conexión ", ["connectionId"], " no está disponible."],
   "1b71a62f4551088c": ["La credencial de conexión ", ["connectionId"], " no está disponible."],
-  "14c3786a3f156c23": [
-    "Esta dirección ahora ejecuta otra instalación de T3 Code (",
+  "2f34a3800901759a": [
+    "This address now runs a different D3 Code install (",
     ["actual"],
-    ", no ",
+    ", not ",
     ["expected"],
-    "). Elimina esta conexión y vuelve a añadirla."
+    "). Remove this connection and add it again."
   ],
   "6a7eefcdebd51956": "La credencial del entorno no es válida.",
   "0a923bdf389555ac": "La credencial del entorno no concede el acceso necesario.",
@@ -2754,7 +2744,7 @@
     ],
     ")."
   ],
-  "c8b5aa11f271a13f": ["T3 Code en ", ["host"], " estaba demasiado ocupado para responder."],
+  "e44fe1d5ed1e5c7d": ["D3 Code on ", ["host"], " was too busy to answer."],
   "8abbb805af80b2a5": "Los datos de emparejamiento no son válidos.",
   "f0d1a3ad1f6a872f": [
     "Esa dirección lleva a ",
@@ -2765,12 +2755,8 @@
   "78b74c9039fcde9a": "Solo se pueden editar los entornos bearer guardados.",
   "3aebd53b885b54da": "La credencial bearer guardada no está disponible.",
   "91944040850cf263": "La etiqueta del entorno no puede estar vacía.",
-  "b621c5f18bf15dbe": [
-    "Actualiza T3 Code en ",
-    ["host"],
-    " manualmente; no puede actualizarse solo."
-  ],
-  "eb5348123c451d7e": [["host"], " no volvió con una versión compatible de T3 Code."],
+  "6d01a95acfc47004": ["Update D3 Code on ", ["host"], " manually; it cannot update itself."],
+  "ab5c00aaaa18cb7e": [["host"], " did not come back on a compatible D3 Code version."],
   "967e098b5f1cd486": "Disponible",
   "7ca97056e5a14fad": "Sin conexión",
   "e5178e2feb17b236": "Conectando...",
@@ -2916,7 +2902,7 @@
   "95690dfe04bff138": ["El relay encontró un error interno (", ["reason"], ")."],
   "451052f59781a678": "Se agotó el tiempo de espera del relay antes de terminar la solicitud (HTTP 504). Vuelve a intentarlo en unos minutos. Si sigue fallando, copia el ID de traza cuando lo informes.",
   "cd1b7f7fe4209f60": ["El relay devolvió un HTTP ", ["status"], " inesperado."],
-  "9aaa21da01497d8d": "Estuvo sin conexión un tiempo, así que se eliminó su túnel de T3 Connect. Inicia T3 Code en ese equipo y actualízalo a la última versión para volver a conectar.",
+  "f6ee07b7cd492b45": "Offline for a while, so its T3 Connect tunnel was removed. Start D3 Code on that computer and update it to the latest version to reconnect.",
   "2047a3b7ca77f365": "No se pudo cargar la clave de prueba DPoP del relay.",
   "9516251633488486": "Se agotó el tiempo del intercambio del token de acceso DPoP del relay.",
   "1860144bdea16f13": "Se agotó el tiempo al listar los entornos del relay.",
@@ -3304,12 +3290,12 @@
   "94e485621988ab44": ["Ruta: ", ["path"]],
   "ff56417bdb195448": ["Entorno: ", ["environment"]],
   "d4c2ae84e841347e": ["Esto quita ", ["count"], " entradas de proyecto agrupadas."],
-  "883dcb0264d65bf1": "Esos hilos y los hilos archivados se eliminan de T3 Code. Las sesiones del proveedor se conservan.",
-  "f8991a490732b907": "Los hilos archivados se eliminan de T3 Code. Las sesiones del proveedor se conservan.",
+  "f4a3d02e784aaffa": "Those threads and any archived threads are deleted from D3 Code. Provider sessions are kept.",
+  "5902bef866b5cea6": "Any archived threads are deleted from D3 Code. Provider sessions are kept.",
   "bebcd316dae945d9": "Esto solo quita las entradas del proyecto, no los archivos del disco.",
   "35dbd4fa0d95b57e": "Las demás entradas de este proyecto agrupado no se ven afectadas.",
   "0e54bead1984a4c7": "Esta acción no se puede deshacer.",
-  "fc2ffe5f298d89fa": "Esta sesión del entorno ya no es válida (invalid_credential). Actualiza la página o cierra y vuelve a abrir T3 Code.",
+  "e4665f5b2b5416da": "This environment session is no longer valid (invalid_credential). Refresh the page or quit and reopen D3 Code.",
   "f35ed412353e4761": "El entorno no respondió a la solicitud de la PR.",
   "fbd8f6c6e68baa18": "Se eliminó el entorno.",
   "d08ccb18ce9f350f": "La conexión HTTP del entorno no está lista.",
@@ -3542,7 +3528,7 @@
   "86fd5e56fce46f08": "Hook configurado",
   "983f531acc51c3c2": "¿Por qué se me pregunta esto?",
   "2f74dfe54d8347e3": "El acceso completo omite las aprobaciones, pero una regla de preguntar en los ajustes del propio agente coincide con esta acción, así que sigue preguntando. Quita o restringe esa regla para dejar de ver estas solicitudes.",
-  "ec72bcb7a2beb08b": "El acceso completo omite las aprobaciones, pero el agente sigue deteniéndose en algunas comprobaciones de seguridad propias que ningún ajuste puede omitir, como una eliminación cuya ruta no puede verificar. T3 Code no puede desactivarlas, así que revisa la solicitud y apruébala si es lo que esperas.",
+  "c721e8d55d361c00": "Full access skips approvals, but the agent still stops for a few safety checks of its own that no setting can skip, such as a delete whose path it can't verify. D3 Code can't turn these off, so check the request and approve it if it's what you expect.",
   "1c7d050a23500052": [
     [
       "count",
@@ -5481,15 +5467,15 @@
   "b6696b946a92478c": [["name"], " (configuración, al resolver)"],
   "28876a1af0f91aaf": [["name"], " (configuración)"],
   "88cabe9d3d76aa3c": [["name"], " (al resolver)"],
-  "1d532ae8b2574e59": [
-    "Este prompt tiene más de ",
+  "ee0958be3390d501": [
+    "This prompt is longer than ",
     ["maxLength"],
-    " caracteres, así que T3 Code no lo abrió."
+    " characters, so D3 Code did not open it."
   ],
-  "6c259b0d84925fb1": "Este prompt solo tenía caracteres ocultos, así que puede ser malicioso. T3 Code no lo abrió.",
-  "5ce2e1997e265e92": "Este enlace apunta a una pull request que T3 Code no puede leer.",
+  "e7f6ba78a305404f": "This prompt had only hidden characters, so it may be malicious. D3 Code did not open it.",
+  "8ebd2c8a6535f65e": "This link names a pull request D3 Code cannot read.",
   "7e2a2a42f64ae9aa": "Este enlace no tiene prompt.",
-  "a1c2c8fb58478ef7": "Este enlace apunta a un repositorio que T3 Code no puede leer.",
+  "afe086f272c42662": "This link names a repository D3 Code cannot read.",
   "f6dd82054d2c8b75": [
     "Cuando te detengas, ",
     ["environment"],
@@ -5764,7 +5750,6 @@
   "53bd5713144c647c": "Rama base",
   "1a1bbef01a4c2aaf": "Destino",
   "b6d8055f0ebe5dbc": "Almacenamiento del cliente",
-  "eca8f0f5e82dca02": "Diagnóstico",
   "fc4d22d805be5987": "Cuenta",
   "52057c74d550af7f": "Licencias de código abierto",
   "91f39260b17d267c": "Aviso de licencia",
@@ -5793,7 +5778,7 @@
   "5d4dcc8a1fbee6bf": "Vista previa",
   "11d80d67a8861a8c": "Beta",
   "72204cfcf2944f48": "Superficie de control móvil para tus entornos de código en vivo",
-  "4dff75c6cde64b6e": "T3 Code, Hilos",
+  "24e2f146d214c2fb": "D3 Code, Threads",
   "fef8fba3d31d6e90": ["Reintentar la subida de ", ["name"]],
   "c487d01b5d9e8bf4": ["Subiendo ", ["name"], ", ", ["percent"], "%"],
   "6958c12e7c5bf16f": "Reintentar",
@@ -6792,12 +6777,12 @@
   "82bcca755b3375da": "El túnel de vista previa está desactivado allí, así que sus servidores locales solo se abren en el navegador transmitido.",
   "02149a5e94cf92b9": "Este dispositivo no puede abrir páginas de localhost",
   "01e9eeba94f16e47": [["reason"], " Aún puedes usar el navegador transmitido para esta pestaña."],
-  "dfeb121b3d5b58c6": ["Actualiza T3 Code en ", ["environment"]],
+  "0f73bedd2a054f02": ["Update D3 Code on ", ["environment"]],
   "75468727bc97f171": ["Sin conexión con ", ["environment"]],
   "ef0966762e0bc8a2": ["No se puede acceder a ", ["host"]],
-  "af5b12bdf2165f3d": [
+  "5a2a46bba629e761": [
     ["environment"],
-    " ejecuta una versión de T3 Code que no puede abrir sus páginas de localhost en este dispositivo. Actualízala allí y vuelve a intentarlo."
+    " runs a version of D3 Code that can't open its localhost pages on this device. Update it there, then try again."
   ],
   "e0024a2eaf9b5531": [
     "Las páginas del localhost de ",
@@ -6970,24 +6955,24 @@
   "a35685d9ad9de747": "Cargando entornos en la nube vinculados.",
   "91ca3ba7b2f9d6b6": "No hay más entornos en la nube vinculados.",
   "25ac3bfd75b701a9": ["Nuevo dispositivo conectado a ", ["environment"]],
-  "dc169b011b0738a6": [
+  "5f483b1c09df5793": [
     ["device"],
-    " se conectó a través de ",
+    " connected through ",
     ["product"],
-    ". Si no fuiste tú, quítalo en Ajustes → Acceso en T3 Code en ese ordenador."
+    ". If this was not you, remove it in Settings → Access in D3 Code on that computer."
   ],
-  "c8b9648b261cadc6": [
+  "bfc6895be0355110": [
     [
       "count",
       "plural",
       {
-        "one": [["count"], " dispositivo se conectó"],
-        "other": [["count"], " dispositivos se conectaron"]
+        "one": [["count"], " device"],
+        "other": [["count"], " devices"]
       }
     ],
-    " a través de ",
+    " connected through ",
     ["product"],
-    ". Si no fuiste tú, quítalos en Ajustes → Acceso en T3 Code en ese ordenador."
+    ". If this was not you, remove them in Settings → Access in D3 Code on that computer."
   ],
   "f4482215b2e1d77f": "La solicitud ya no está en espera",
   "e6ba1e177afbaf94": "Caducó o se respondió en otro sitio.",
@@ -7031,10 +7016,10 @@
   "85a52700c61c0ced": "Dirección",
   "0c883e0c85fa0dc2": "Código",
   "1beaf4a85c14844b": "Código de emparejamiento",
-  "063bcb497a48e505": [
-    "Crea un código de emparejamiento en ",
+  "b08a1a72a494ea64": [
+    "Create a pairing code on ",
     ["environment"],
-    ", en sus Ajustes → Compartir y acceso o con `t3 auth pairing create`, e introdúcelo aquí."
+    ", in its Settings → Sharing & access or with `d3 auth pairing create`, and enter it here."
   ],
   "db241d2806290873": "Para máquinas de tu red local o tailnet. La máquina conserva sus propias credenciales de proveedores.",
   "7faad0b047fe4aa9": "Escanear código QR",
@@ -7219,16 +7204,6 @@
       "t": "s"
     }
   },
-  "16f7045d6e848fd9": "Fallos al iniciar",
-  "464403aea87c6189": "Registro de fallos no disponible",
-  "7464b878a45eda77": "Los registros de fallos al iniciar solo se guardan en las compilaciones de la tienda y de TestFlight.",
-  "02a6498aa557646c": "No hay fallos al iniciar",
-  "551565c1486bab13": "Nada ha tumbado la app durante el inicio en los últimos 7 días.",
-  "21909c9df33e218b": "Acciones",
-  "f0f10661820bdfea": "Copiado",
-  "b2f86b4d505ef0ab": "Copiar informe de fallo",
-  "93eb8ae0bf209025": "Leyendo el registro de fallos…",
-  "4429ccae147b2b2f": "Pega el informe en una incidencia de GitHub. Contiene la versión de la app, el mensaje de error de JavaScript y la pila de componentes. Los mensajes de error pueden citar valores de la app, así que revísalo antes de compartirlo.",
   "1dd993097b000338": "No se pudo mostrar el diff",
   "9f5803fbf9c4c9f2": "Prueba a cargar de nuevo la vista del diff.",
   "6303d25312581389": "Reintentar diff",
@@ -7441,10 +7416,9 @@
   "20de429f218cecde": [["name"], " está sobrecargado"],
   "cc68f10e6c5a1150": "Los agentes esperan una y otra vez mientras el sistema libera memoria, así que pueden dejar de responder. Detener el agente más grande ayuda al resto.",
   "86bfd4007360f1b2": "Los agentes fallan cuando el disco se llena. Elimina los worktrees que ya no necesites.",
-  "54088d2b7b56b87b": [
-    "Quedan ",
+  "0468f4af7fcf3c02": [
     ["free"],
-    " donde T3 Code guarda sus datos y worktrees. Los agentes fallan cuando se llena. Elimina los worktrees que ya no necesites."
+    " left where D3 Code keeps its data and worktrees. Agents fail once it is full. Remove worktrees you no longer need."
   ],
   "79c1175191d93fb9": "El trabajo espera una CPU libre la mayor parte del tiempo, así que los agentes y las compilaciones van lentos.",
   "a6932d527b6e3772": "El trabajo espera la mayor parte del tiempo a lecturas y escrituras del disco, así que los agentes van lentos.",
@@ -7704,7 +7678,7 @@
   "a20baba0c6f9c47f": "Conectar un entorno",
   "ae0851d12d2bdf5d": "Aquí aparecen las issues de los proyectos de tus entornos.",
   "d499607681259951": "Vuelve a conectarte para cargar issues.",
-  "129754340233135d": "Actualiza el servidor de T3 Code del entorno para explorar issues.",
+  "a9afdef01d1650c6": "Update the environment's D3 Code server to browse issues.",
   "6302509a41c43566": "Añade un entorno en Ajustes para explorar sus issues.",
   "fc6d5dcb13f10325": "Este dispositivo no tiene permiso para cambiar el control de versiones en este entorno.",
   "e3637d4c1e914b96": "Vuelve a conectarte para hacer cambios.",
@@ -9427,12 +9401,8 @@
   "fb3e47fd490abb12": "Borrar búsqueda de hilos",
   "73c444d8a301d049": "Primero abre un formulario de tarea programada.",
   "82d19e72f239570e": "No hay hilos coincidentes",
-  "048f1619c9b7a71d": "Falló la actualización",
-  "98221e86b713e652": "Comprobando…",
-  "bff2cac3aec08574": "Descargando…",
-  "e53efea34895f488": "Actualización lista",
-  "e0f68c2e11d6a0a1": "Reiniciando…",
   "2db0c95613f59c24": "App",
+  "c6ec58887a18667e": "Download updates",
   "18040c4f55f3b533": "Versión",
   "89607fc089432360": ["¿Borrar la caché de ", ["environment"], "?"],
   "439396cf73bd66d6": "Esto quita los hilos sin conexión, los metadatos del servidor y las ramas en caché de este entorno. La conexión guardada y las credenciales se mantienen.",
@@ -9441,6 +9411,7 @@
   "e1a3b3c72fc2b1b5": "Esto quita los datos sin conexión de todos los entornos. Las conexiones, credenciales, datos de la cuenta y preferencias de la app se mantienen.",
   "8edd95f4b3296668": "Borrar todas las cachés",
   "e71312b4146fa272": "Cachés de entornos",
+  "21909c9df33e218b": "Acciones",
   "07c08d8848b6b769": ["Borrar ", ["size"]],
   "3a006fac1ccf309d": "Borrar cachés",
   "990fbcf67ee6866e": ["Borrar ", ["size"], " de datos en caché"],
@@ -9481,6 +9452,7 @@
   "a98dd2820514f1f8": "Actualización en cola",
   "5c9c90869136d851": "Actualización en curso",
   "d0f8d64ce6c3a96d": "Actualización completada",
+  "048f1619c9b7a71d": "Falló la actualización",
   "7c822139370cacc2": "Actualización sin cambios",
   "028bf979f151d2a6": ["Actualizar ", ["provider"]],
   "765b349b61bb515d": "Este entorno ya no está guardado en este dispositivo.",
@@ -10091,6 +10063,7 @@
   "ad4b2266be8e33a7": ["Progreso de la descarga de ", ["model"]],
   "a135458db20815f8": "Modelo local",
   "89761ede903fb92e": "No disponible en este entorno",
+  "98221e86b713e652": "Comprobando…",
   "7e5e2d5fb7782e28": ["Verificando ", ["model"], "…"],
   "b08c65636c1e0169": ["Descargando ", ["model"], " · ", ["percent"], "%"],
   "d43bc620c41b02e2": ["Modelo local · ", ["size"]],
@@ -10494,6 +10467,7 @@
   "b2ec7dff2dde1179": "Editando mensaje en cola",
   "3cf5edff32d8b019": "Descartar límites de uso",
   "3b83ac2c1d6ca9ae": "Límites de uso",
+  "f0f10661820bdfea": "Copiado",
   "08f84137ff220fcd": "Fecha y hora",
   "3b5b767e7f5cb670": "Duración",
   "ab1925265e8f195c": "Minutos",
@@ -11068,7 +11042,7 @@
   "c8b554791f39f200": [["title"], " ", ["before"], " → ", ["after"], " tokens"],
   "a2195e7a986c1341": "Pendiente",
   "c2cd1abeed1da46d": "Compactación del contexto",
-  "202218c66cf95127": "Enviado por T3 Code",
+  "9430be8b5ba84922": "Sent by D3 Code",
   "c37f986818531665": "Editar mensaje pendiente",
   "de5331276861cb54": "Copiar mensaje",
   "afe99176d9110617": "Bifurcar desde esta respuesta",
@@ -11840,12 +11814,6 @@
   "94a98eaedcb11fe4": "El servidor no pudo prepararlo.",
   "bd3eb121e41826a9": "No se pudieron cargar los borradores.",
   "2fb50136186574af": "Triaje",
-  "ca910cc23088a216": "No se pudo descargar la actualización.",
-  "2c04f3c4fc32a199": "No se pudo guardar el estado pendiente.",
-  "e73066565ec617af": "Descargada, pero no se pudo reiniciar la app.",
-  "33ceaf55cd028504": "Se ha descargado una versión nueva que se instala automáticamente la próxima vez que salgas de la app. ¿Instalarla ahora?",
-  "e821adbeb7085e2f": "Más tarde",
-  "f6b7dae49b652100": "Instalar ahora",
   "6753deea17e91bf5": "Uso compartido de ChatGPT",
   "6548d89073d94bb4": [
     {
@@ -11856,7 +11824,7 @@
   ],
   "1f8486f9b5a75976": "No se pudo guardar el acceso al uso",
   "411d9136c9e0dae3": "¿Mostrar el uso de los agentes?",
-  "b8621dc367f22530": "T3 Code lee esto de cada agente en todo el sistema. Elige qué agentes permitir.",
+  "7b61f05bdf261cfa": "D3 Code reads these from each agent, system-wide. Pick which agents to allow.",
   "16d1331d666983ae": "Puedes cambiarlo para cada agente en Configuración → Proveedores en la web o el escritorio.",
   "20b2af0ee024aed5": [["environment"], " · ", ["detail"]],
   "a4620bf76d66be52": "Permitir",
@@ -12140,7 +12108,7 @@
   "3c3a60f7ed588826": "No se pudo leer esta grabación. Vuelve a grabar.",
   "136e886dfbe5951a": "La grabadora de voz no está lista. Inténtalo de nuevo.",
   "a10ccb794f8ad2a5": "Instala un modelo de transcripción para este entorno en Ajustes → Voz e inténtalo de nuevo.",
-  "8aa3e3ac3bbc5255": "Actualiza T3 Code para transcribir en un entorno.",
+  "c68fcca0439ac28f": "Update D3 Code to transcribe on an environment.",
   "392ddd7038b5cc2b": "Preparando",
   "357e12a1c75e47a0": ["Grabando ", ["time"]],
   "ab3942bf93ba68fc": "Transcribiendo",

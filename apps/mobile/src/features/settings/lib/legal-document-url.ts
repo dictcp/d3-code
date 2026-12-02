@@ -1,10 +1,10 @@
-const DEFAULT_MARKETING_SITE_URL = "https://t3.codes";
-
-function resolveMarketingSiteUrl(override: string | undefined): URL {
+const FORK_SOURCE_URL = "https://github.com/dictcp/d3-code/blob/d3-code";
+function resolveMarketingSiteUrl(override: string | undefined): URL | undefined {
+  if (!override?.trim()) return undefined;
   try {
-    const url = new URL(override?.trim() || DEFAULT_MARKETING_SITE_URL);
+    const url = new URL(override.trim());
     if (url.protocol !== "https:" && url.protocol !== "http:") {
-      return new URL(DEFAULT_MARKETING_SITE_URL);
+      return undefined;
     }
 
     url.search = "";
@@ -12,20 +12,22 @@ function resolveMarketingSiteUrl(override: string | undefined): URL {
     url.pathname = `${url.pathname.replace(/\/+$/, "")}/`;
     return url;
   } catch {
-    return new URL(DEFAULT_MARKETING_SITE_URL);
+    return undefined;
   }
 }
 
 const MARKETING_SITE_URL = resolveMarketingSiteUrl(process.env.EXPO_PUBLIC_MARKETING_SITE_URL);
 
-function marketingSiteDocumentUrl(path: string): string {
-  return new URL(path, MARKETING_SITE_URL).toString();
+function marketingSiteDocumentUrl(path: string, sourcePath: string): string {
+  return MARKETING_SITE_URL
+    ? new URL(path, MARKETING_SITE_URL).toString()
+    : `${FORK_SOURCE_URL}/${sourcePath}`;
 }
 
-const PRIVACY_POLICY_URL = marketingSiteDocumentUrl("privacy-policy");
-const SECURITY_POLICY_URL = marketingSiteDocumentUrl("security-policy");
-const TERMS_OF_SERVICE_URL = marketingSiteDocumentUrl("terms-of-service");
-export const LEGAL_URL = marketingSiteDocumentUrl("legal");
+const PRIVACY_POLICY_URL = marketingSiteDocumentUrl("privacy-policy", "docs/user/telemetry.md");
+const SECURITY_POLICY_URL = marketingSiteDocumentUrl("security-policy", "SECURITY.md");
+const TERMS_OF_SERVICE_URL = marketingSiteDocumentUrl("terms-of-service", "LICENSE");
+export const LEGAL_URL = marketingSiteDocumentUrl("legal", "docs/user/telemetry.md");
 
 const ALLOWED_LEGAL_DOCUMENT_URLS = [
   LEGAL_URL,

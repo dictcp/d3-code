@@ -1,6 +1,6 @@
 # Maintenance, power, and diagnostics
 
-Control how aggressively T3 Code runs background checks, keep your computer awake while agents work, inspect server health.
+Control how aggressively D3 Code runs background checks, keep your computer awake while agents work, inspect server health.
 
 ## Background activity and power
 

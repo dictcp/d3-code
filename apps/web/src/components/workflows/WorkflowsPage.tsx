@@ -297,7 +297,7 @@ export function WorkflowsPage() {
                 <SelectTrigger
                   size="sm"
                   className="w-auto max-w-72"
-                  aria-label={gt({ context: "a T3 Code server to pick" })`Environment`}
+                  aria-label={gt({ context: "a D3 Code server to pick" })`Environment`}
                 >
                   <SelectValue>
                     {away ??
@@ -429,7 +429,7 @@ export function WorkflowsPage() {
           <PreviewPanelShell
             mode={wide ? "inline" : "embedded"}
             restoreFocusOnUnmount={restorePaneFocus}
-            widthStorageKey="t3code:workflow-pane-width"
+            widthStorageKey="d3code:workflow-pane-width"
             defaultWidth={
               typeof window === "undefined" ? 640 : Math.min(672, Math.floor(window.innerWidth / 2))
             }
